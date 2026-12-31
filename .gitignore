@@ -1,0 +1,11 @@
+.dockerignore
+.env*
+config/master.key
+config/credentials/*.key
+storage/*
+log/*
+tmp/*
+.ruby-lsp/
+.claude/settings.local.json
+
+
